@@ -3,11 +3,15 @@
 [![img](https://img.shields.io/github/license/F4ban/codespaces.el.svg)](https://raw.githubusercontent.com/F4ban/codespaces.el/main/LICENSE)
 
 
+<p align="center">
+  <img src="./assets/logo.svg" width="128" alt="codespaces.el logo">
+</p>
+
 ## Codespaces.el
 
 This package provides support for managing [GitHub Codespaces](https://github.com/features/codespaces) in Emacs and connecting to them via [TRAMP](https://www.gnu.org/software/tramp/). It provides a handy `completing-read` UI that lets you choose from all your created codespaces.
 
-![img](./demo.gif)
+![img](./assets/demo.gif)
 
 Here is an example `use-package` declaration:
 
